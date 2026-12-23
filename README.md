@@ -6,6 +6,8 @@ the purpose of this website is for people to learn more about me, while also giv
 
 link to the game: https://w1qls.itch.io/amerun 
 
+HOW TO DOWNLOAD: click on the link, you will be directed to my itch.io page. Download the exe file and just run it ! 
+
 features:
 
 - intro dialogue

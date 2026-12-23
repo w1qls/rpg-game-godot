@@ -25,3 +25,9 @@ Once the player finishes that mission they have the option to either leave and g
 However the character isn't sure if they even want to leave as they build a new life on the island.
 
 I only used ai to debug most of the code is mine or from guides/tutorials.
+
+
+https://github.com/user-attachments/assets/d80196ee-91b8-4a61-b825-5897f290abb7
+
+
+

@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://df8e74rf7gdim"]
+
+[ext_resource type="Script" uid="uid://cr8yjfrukuubp" path="res://npc.gd" id="1_xxcha"]
+[ext_resource type="Texture2D" uid="uid://hl0v88efpg1c" path="res://sprite/character_9-16.png" id="2_kh24r"]
+[ext_resource type="Resource" uid="uid://4roqdb5oal2b" path="res://npc.dialogue" id="2_ul7y6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ul7y6"]
+atlas = ExtResource("2_kh24r")
+region = Rect2(64, 80, 16, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bc6q4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ul7y6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xxcha"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mcvl2"]
+size = Vector2(50, 41)
+
+[node name="Npc" type="Node2D" unique_id=616055152]
+script = ExtResource("1_xxcha")
+dialogue_resource = ExtResource("2_ul7y6")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=916186642]
+scale = Vector2(1.3244941, 1.7121729)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=624018971]
+sprite_frames = SubResource("SpriteFrames_bc6q4")
+frame_progress = 0.31499964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=103690082]
+shape = SubResource("RectangleShape2D_xxcha")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=580925533]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1005790628]
+position = Vector2(9, 2)
+scale = Vector2(1.41, 1.41)
+shape = SubResource("RectangleShape2D_mcvl2")
+
+[node name="Label" type="Label" parent="." unique_id=624401970]
+offset_left = -13.0
+offset_top = -19.000002
+offset_right = 96.0
+offset_bottom = 3.999998
+scale = Vector2(0.22729549, 0.22558726)
+text = "Press E to talk"
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

@@ -1,0 +1,312 @@
+[gd_scene format=3 uid="uid://b74nf5h3f52e5"]
+
+[ext_resource type="Texture2D" uid="uid://bad56fto6k7e4" path="res://UIBundleFree/MediavelFree.png" id="1_jwbto"]
+[ext_resource type="Script" uid="uid://csrku5rvja67y" path="res://start_menu.gd" id="1_v2mkm"]
+[ext_resource type="Texture2D" uid="uid://dlao1cp8pixx8" path="res://Clouds 5/1.png" id="2_73a2t"]
+[ext_resource type="Texture2D" uid="uid://bt3l0c8vxxf0v" path="res://Sprout Lands - UI Pack - Basic pack/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="2_ia0g5"]
+[ext_resource type="FontFile" uid="uid://bqku4k07m7qh6" path="res://fonts/Minecraft.ttf" id="3_vpdu5"]
+[ext_resource type="Texture2D" uid="uid://72ldlelgjau0" path="res://Clouds 5/2.png" id="3_xsckg"]
+[ext_resource type="Texture2D" uid="uid://df5dhp1alyb5y" path="res://Clouds 5/3.png" id="4_gfl6h"]
+[ext_resource type="Texture2D" uid="uid://d0akdyiodc7ee" path="res://Clouds 5/4.png" id="5_kefd2"]
+[ext_resource type="Texture2D" uid="uid://fya0numjub18" path="res://Clouds 5/5.png" id="6_acoh7"]
+[ext_resource type="Texture2D" uid="uid://daid6n13ud6vx" path="res://UIBundleFree/freefantasy.png" id="10_xsckg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = ExtResource("1_jwbto")
+region = Rect2(0, 0.5885601, 75.783585, 93.85747)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2mkm"]
+atlas = ExtResource("2_ia0g5")
+region = Rect2(161.33704, 177.70325, 93.90802, 28.736893)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgi0o"]
+atlas = ExtResource("2_ia0g5")
+region = Rect2(257.03717, 177.70325, 93.90802, 28.736893)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cb5r7"]
+atlas = ExtResource("10_xsckg")
+region = Rect2(79, 43.5, 82, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gfl6h"]
+atlas = ExtResource("1_jwbto")
+region = Rect2(144.47115, 31.322657, 15.69133, 16.903158)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acoh7"]
+atlas = ExtResource("1_jwbto")
+region = Rect2(160.6633, 31.807472, 15.42984, 16.434448)
+
+[node name="start_menu" type="Control" unique_id=406698452]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v2mkm")
+
+[node name="bg" type="TextureRect" parent="." unique_id=618721693]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_73a2t")
+
+[node name="bg2" type="TextureRect" parent="." unique_id=62759336]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_xsckg")
+
+[node name="bg3" type="TextureRect" parent="." unique_id=1233131128]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_gfl6h")
+
+[node name="bg4" type="TextureRect" parent="." unique_id=404032056]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_kefd2")
+
+[node name="bg5" type="TextureRect" parent="." unique_id=1036004395]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_acoh7")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=925044026]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.0
+offset_top = -275.0
+offset_right = 210.00012
+offset_bottom = 275.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_eb6dy")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect" unique_id=1203770477]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -141.00006
+offset_top = -119.0
+offset_right = 308.99994
+offset_bottom = 431.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.64, 0.64)
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="start" type="TextureButton" parent="TextureRect/VBoxContainer" unique_id=162225792]
+custom_minimum_size = Vector2(300, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = SubResource("AtlasTexture_v2mkm")
+texture_hover = SubResource("AtlasTexture_pgi0o")
+stretch_mode = 0
+
+[node name="start_text" type="Label" parent="TextureRect/VBoxContainer/start" unique_id=757465097]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("3_vpdu5")
+theme_override_font_sizes/font_size = 40
+text = "START"
+
+[node name="credits" type="TextureButton" parent="TextureRect/VBoxContainer" unique_id=328159471]
+custom_minimum_size = Vector2(300, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = SubResource("AtlasTexture_v2mkm")
+texture_hover = SubResource("AtlasTexture_pgi0o")
+stretch_mode = 0
+
+[node name="credits_text" type="Label" parent="TextureRect/VBoxContainer/credits" unique_id=833719581]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -20.0
+offset_right = 69.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("3_vpdu5")
+theme_override_font_sizes/font_size = 40
+text = "CREDITS"
+
+[node name="quit" type="TextureButton" parent="TextureRect/VBoxContainer" unique_id=1972035366]
+custom_minimum_size = Vector2(300, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = SubResource("AtlasTexture_v2mkm")
+texture_hover = SubResource("AtlasTexture_pgi0o")
+stretch_mode = 0
+
+[node name="quit_text" type="Label" parent="TextureRect/VBoxContainer/quit" unique_id=1513148140]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.0
+offset_top = -17.45
+offset_right = 39.0
+offset_bottom = 65.55
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("3_vpdu5")
+theme_override_font_sizes/font_size = 40
+text = "QUIT
+"
+
+[node name="credits_sprite" type="TextureRect" parent="." unique_id=1961213401]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -202.0
+offset_top = -264.0
+offset_right = 248.0
+offset_bottom = 286.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_cb5r7")
+
+[node name="credits_text_thanks" type="Label" parent="credits_sprite" unique_id=895884249]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -257.0
+offset_top = -116.0
+offset_right = 301.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9170111, 1.0544555)
+theme_override_font_sizes/font_size = 15
+text = "I want to thank all these lovely people
+who make assets for free.
+Without you guys
+I surely wouldn't be able to
+ even start making a game !"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="credits_text_thanks2" type="Label" parent="credits_sprite" unique_id=1849909444]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = 42.0
+offset_right = 278.0
+offset_bottom = 214.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 15
+text = "Pixel Frog
+Maeve
+ToffeeCraft
+Cub Nooble
+Gif
+(all can be found on itch io)
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="credits_text_thanks3" type="Label" parent="credits_sprite" unique_id=500513761]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -44.0
+offset_right = 278.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 9
+theme_override_font_sizes/font_size = 26
+text = "THANKS TO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="button_back" type="TextureButton" parent="credits_sprite" unique_id=446580481]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 155.0
+offset_top = -144.0
+offset_right = 219.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = SubResource("AtlasTexture_gfl6h")
+texture_pressed = SubResource("AtlasTexture_acoh7")
+texture_hover = SubResource("AtlasTexture_acoh7")
+
+[connection signal="pressed" from="TextureRect/VBoxContainer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="TextureRect/VBoxContainer/credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="TextureRect/VBoxContainer/quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="credits_sprite/button_back" to="." method="_on_button_back_pressed"]

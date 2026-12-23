@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://blbdn2f7oj08x"]
+
+[ext_resource type="PackedScene" uid="uid://clo14naw8l07w" path="res://balloon.tscn" id="1_yjqpq"]
+[ext_resource type="Resource" uid="uid://cot3ab4uuy27m" path="res://dialogue.dialogue" id="2_4bx60"]
+
+[node name="Node2D" type="Node2D" unique_id=1887046005]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=89379489]
+offset_right = 1157.0
+offset_bottom = 655.0
+color = Color(0.05859375, 0.05859375, 0.05859375, 1)
+
+[node name="ExampleBalloon" parent="." unique_id=38036521 instance=ExtResource("1_yjqpq")]
+dialogue_resource = ExtResource("2_4bx60")
+start_from_cue = "start"
+auto_start = true

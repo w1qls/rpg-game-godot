@@ -1,0 +1,11 @@
+~ start
+???: Oh my...
+???: Please don't hurt me!
+You: What?
+You: What are you talking about? Please you need to help me I'm lost and don't know where I am!
+???: You're really not gonna rob me??
+???: Well then... I suppose I should introduce myself. My name is Moira! What's yours?
+
+$> ask_player_name()
+
+Moira: It's nice to meet you, {{player_name}}!
